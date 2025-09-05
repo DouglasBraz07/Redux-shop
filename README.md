@@ -1,12 +1,80 @@
-# React + Vite
+# 🛒 Redux Shop Inicial
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🎯 Propósito da aplicação
 
-Currently, two official plugins are available:
+Este projeto foi desenvolvido para **praticar e consolidar os conceitos fundamentais do Redux** dentro de uma aplicação React.  
+A ideia é simular um **mini e-commerce**, onde o usuário pode:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-   visualizar produtos,
+    
+-   adicioná-los ao carrinho,
+    
+-   remover itens,
+    
+-   acompanhar a quantidade total de produtos no ícone do carrinho.
+    
 
-## Expanding the ESLint configuration
+O foco principal não é a interface final, mas sim a **implementação do fluxo Redux** do início ao fim.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+----------
+
+## 🛠️ Tecnologias utilizadas
+
+-   **React** → construção da interface.
+    
+-   **Redux** → gerenciamento de estado global.
+    
+-   **React Redux** → integração do Redux com os componentes React.
+    
+-   **React Router DOM** → gerenciamento das páginas/rotas.
+    
+-   **Styled Components** → estilização de componentes.
+    
+
+----------
+
+## ✨ Funcionalidades
+
+-   Listagem de produtos mockados a partir de um JSON.
+    
+-   Adição de produtos ao carrinho através de uma **action** (`ADD_PRODUCT_TO_CART`).
+    
+-   Remoção de produtos do carrinho através de uma **action** (`REMOVE_PRODUCT_FROM_CART`).
+    
+-   Contador dinâmico no ícone do carrinho mostrando o número de itens.
+    
+-   Página exclusiva para exibir os produtos adicionados.
+    
+
+----------
+
+## 🧩 Decisões de desenvolvimento
+
+-   Os produtos são identificados inicialmente apenas por **name** e **price**, pois são os dados mínimos para simular a lógica do carrinho.
+    
+-   O botão de adicionar/remover foi decidido com base na presença do item no estado global. Se o produto já estiver no carrinho, o botão muda para "Remover".
+    
+-   A separação em **actions, reducers e store** dentro da pasta `store/` segue o padrão de organização do Redux, facilitando manutenção e escalabilidade.
+    
+-   O contador do carrinho (`CartProductsCounter`) foi implementado como um componente independente para reaproveitamento no header.
+    
+
+----------
+
+## ▶️ Como rodar o projeto
+
+`# Clone o repositório git clone https://github.com/SEU_USUARIO/redux-shop-inicial.git # Entre na pasta do projeto  cd redux-shop-inicial # Instale as dependências npm install # Rode a aplicação npm run dev` 
+
+Acesse em: **[http://localhost:5173/](http://localhost:5173/)**
+
+----------
+
+📌 Esse projeto serve como **base de aprendizado** para qualquer aplicação que utilize Redux, podendo ser expandido no futuro com:
+
+-   cálculo do valor total do carrinho,
+    
+-   controle de quantidades,
+    
+-   persistência no localStorage,
+    
+-   integração com uma API real.
